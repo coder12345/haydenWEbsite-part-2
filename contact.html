@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f8f5e9" name="theme-color"/>
+  <title>
+   Contact Me | The Greenhouse
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a aria-label="The Greenhouse home" class="brand" href="index.html">
+    <img alt="The Greenhouse logo" src="images/greenhouse-transparent.png"/>
+   </a>
+  </header>
+  <nav aria-label="Main navigation" class="side-nav">
+   <a href="about.html">
+    More About Me
+   </a>
+   <a href="working-style.html">
+    Working Style
+   </a>
+   <a href="services.html">
+    Services Offered
+   </a>
+   <a href="contact.html">
+    Contact Me
+   </a>
+  </nav>
+  <main>
+   <section class="page-intro contact-intro">
+    <span class="section-tag">
+     Get In Touch
+    </span>
+    <h1>
+     Contact
+     <em>
+      Me
+     </em>
+    </h1>
+   </section>
+   <section class="contact-layout section-wrap">
+    <form class="contact-form" id="contact-form">
+     <div class="form-row">
+      <label>
+       First name
+       <span>
+        *
+       </span>
+       <input autocomplete="given-name" name="firstName" required=""/>
+      </label>
+      <label>
+       Last name
+       <span>
+        *
+       </span>
+       <input autocomplete="family-name" name="lastName" required=""/>
+      </label>
+     </div>
+     <fieldset>
+      <legend>
+       Interested in
+       <span>
+        *
+       </span>
+      </legend>
+      <div class="check-grid">
+       <label>
+        <input name="interest" type="checkbox" value="Individual Therapy"/>
+        Individual therapy
+       </label>
+       <label>
+        <input name="interest" type="checkbox" value="Relationship/Couples Therapy"/>
+        Relationship / couples therapy
+       </label>
+       <label>
+        <input name="interest" type="checkbox" value="Family Therapy"/>
+        Family therapy
+       </label>
+       <label>
+        <input name="interest" type="checkbox" value="Queer Club"/>
+        Queer Club
+       </label>
+       <label>
+        <input name="interest" type="checkbox" value="Collaboration/Referral"/>
+        Collaboration / referral
+       </label>
+      </div>
+     </fieldset>
+     <div class="form-row">
+      <label>
+       Phone
+       <span>
+        *
+       </span>
+       <input autocomplete="tel" name="phone" required="" type="tel"/>
+      </label>
+      <label>
+       Email
+       <span>
+        *
+       </span>
+       <input autocomplete="email" name="email" required="" type="email"/>
+      </label>
+     </div>
+     <fieldset>
+      <legend>
+       Preferred method of contact
+       <span>
+        *
+       </span>
+      </legend>
+      <div class="radio-row">
+       <label>
+        <input name="preferred" required="" type="radio" value="Phone"/>
+        Phone
+       </label>
+       <label>
+        <input name="preferred" type="radio" value="Email"/>
+        Email
+       </label>
+       <label>
+        <input name="preferred" type="radio" value="Both"/>
+        Both
+       </label>
+      </div>
+     </fieldset>
+     <label>
+      Message
+      <span>
+       *
+      </span>
+      <textarea name="message" required="" rows="5"></textarea>
+     </label>
+     <label class="acknowledge">
+      <span>
+       I understand that this form is
+       <strong>
+        not confidential
+       </strong>
+       . My contact information is not collected for marketing purposes or sold.
+       <b>
+        *
+       </b>
+      </span>
+      <select name="acknowledgment" required="">
+       <option value="">
+        Please select
+       </option>
+       <option value="I acknowledge">
+        I acknowledge
+       </option>
+      </select>
+     </label>
+     <button class="button" type="submit">
+      Submit inquiry
+      <span aria-hidden="true">
+       &nearrow;
+      </span>
+     </button>
+     <p aria-live="polite" class="form-status">
+     </p>
+    </form>
+    <aside class="contact-aside">
+     <span class="section-tag">
+      Already working together?
+     </span>
+     <h2>
+      Current
+      <em>
+       Clients
+      </em>
+     </h2>
+  
+     <p>
+      Current clients are provided my office phone number and email during the first session. We discuss resources for support outside of sessions as is clinically indicated. For non-urgent matters, you can also message through the portal!
+     </p>
+    </aside>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="footer-top">
+    <a class="footer-brand" href="index.html">
+     <img alt="" src="images/greenhouse-mark.png"/>
+     <span>
+      <strong>
+       The Greenhouse
+      </strong>
+      <small>
+       Therapy, Support, Community
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Footer navigation" class="footer-links">
+     <a href="about.html">
+      More About Me
+     </a>
+     <a href="working-style.html">
+      Working Style
+     </a>
+     <a href="services.html">
+      Services Offered
+     </a>
+     <a href="contact.html">
+      Contact Me
+     </a>
+    </nav>
+   </div>
+   <div class="footer-note">
+    <p>
+     Hayden Wile: Delaware Social Work License # Upon Request
+    </p>
+    <p>
+     Current Clients: please use the phone number provided in session to contact Hayden at any time; you will receive a response within 24 hours.
+    </p>
+    <p>
+     I do not provide crisis or on-call support outside of regularly scheduled sessions. Clients are provided appropriate non-carceral resources and safety plans as is clinically indicated.
+    </p>
+   </div>
+  </footer>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>
+
