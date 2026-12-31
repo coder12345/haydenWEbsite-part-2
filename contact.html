@@ -45,127 +45,116 @@
     </h1>
    </section>
    <section class="contact-layout section-wrap">
-    <form class="contact-form" id="contact-form">
-     <div class="form-row">
-      <label>
-       First name
-       <span>
-        *
-       </span>
-       <input autocomplete="given-name" name="firstName" required=""/>
-      </label>
-      <label>
-       Last name
-       <span>
-        *
-       </span>
-       <input autocomplete="family-name" name="lastName" required=""/>
-      </label>
-     </div>
-     <fieldset>
-      <legend>
-       Interested in
-       <span>
-        *
-       </span>
-      </legend>
-      <div class="check-grid">
-       <label>
-        <input name="interest" type="checkbox" value="Individual Therapy"/>
-        Individual therapy
-       </label>
-       <label>
-        <input name="interest" type="checkbox" value="Relationship/Couples Therapy"/>
-        Relationship / couples therapy
-       </label>
-       <label>
-        <input name="interest" type="checkbox" value="Family Therapy"/>
-        Family therapy
-       </label>
-       <label>
-        <input name="interest" type="checkbox" value="Queer Club"/>
-        Queer Club
-       </label>
-       <label>
-        <input name="interest" type="checkbox" value="Collaboration/Referral"/>
-        Collaboration / referral
-       </label>
-      </div>
-     </fieldset>
-     <div class="form-row">
-      <label>
-       Phone
-       <span>
-        *
-       </span>
-       <input autocomplete="tel" name="phone" required="" type="tel"/>
-      </label>
-      <label>
-       Email
-       <span>
-        *
-       </span>
-       <input autocomplete="email" name="email" required="" type="email"/>
-      </label>
-     </div>
-     <fieldset>
-      <legend>
-       Preferred method of contact
-       <span>
-        *
-       </span>
-      </legend>
-      <div class="radio-row">
-       <label>
-        <input name="preferred" required="" type="radio" value="Phone"/>
-        Phone
-       </label>
-       <label>
-        <input name="preferred" type="radio" value="Email"/>
-        Email
-       </label>
-       <label>
-        <input name="preferred" type="radio" value="Both"/>
-        Both
-       </label>
-      </div>
-     </fieldset>
-     <label>
-      Message
-      <span>
-       *
-      </span>
-      <textarea name="message" required="" rows="5"></textarea>
-     </label>
-     <label class="acknowledge">
-      <span>
-       I understand that this form is
-       <strong>
-        not confidential
-       </strong>
-       . My contact information is not collected for marketing purposes or sold.
-       <b>
-        *
-       </b>
-      </span>
-      <select name="acknowledgment" required="">
-       <option value="">
-        Please select
-       </option>
-       <option value="I acknowledge">
-        I acknowledge
-       </option>
-      </select>
-     </label>
-     <button class="button" type="submit">
-      Submit inquiry
-      <span aria-hidden="true">
-       &nearrow;
-      </span>
-     </button>
-     <p aria-live="polite" class="form-status">
-     </p>
-    </form>
+    <form action="https://formspree.io/f/mpqvnkbl" method="POST" class="contact-form" id="contact-form">
+
+    <input type="hidden" name="_subject" value="New Greenhouse Website Inquiry">
+
+    <div class="form-row">
+        <label>
+            First name
+            <span>*</span>
+            <input autocomplete="given-name" name="firstName" required>
+        </label>
+
+        <label>
+            Last name
+            <span>*</span>
+            <input autocomplete="family-name" name="lastName" required>
+        </label>
+    </div>
+
+    <fieldset>
+        <legend>Interested in <span>*</span></legend>
+
+        <div class="check-grid">
+            <label>
+                <input name="interest" type="checkbox" value="Individual Therapy">
+                Individual therapy
+            </label>
+
+            <label>
+                <input name="interest" type="checkbox" value="Relationship/Couples Therapy">
+                Relationship / couples therapy
+            </label>
+
+            <label>
+                <input name="interest" type="checkbox" value="Family Therapy">
+                Family therapy
+            </label>
+
+            <label>
+                <input name="interest" type="checkbox" value="Queer Club">
+                Queer Club
+            </label>
+
+            <label>
+                <input name="interest" type="checkbox" value="Collaboration/Referral">
+                Collaboration / referral
+            </label>
+        </div>
+    </fieldset>
+
+    <div class="form-row">
+        <label>
+            Phone
+            <span>*</span>
+            <input autocomplete="tel" name="phone" required type="tel">
+        </label>
+
+        <label>
+            Email
+            <span>*</span>
+            <input autocomplete="email" name="email" required type="email">
+        </label>
+    </div>
+
+    <fieldset>
+        <legend>Preferred method of contact <span>*</span></legend>
+
+        <div class="radio-row">
+            <label>
+                <input name="preferred" required type="radio" value="Phone">
+                Phone
+            </label>
+
+            <label>
+                <input name="preferred" type="radio" value="Email">
+                Email
+            </label>
+
+            <label>
+                <input name="preferred" type="radio" value="Both">
+                Both
+            </label>
+        </div>
+    </fieldset>
+
+    <label>
+        Message
+        <span>*</span>
+        <textarea name="message" required rows="5"></textarea>
+    </label>
+
+    <label class="acknowledge">
+        <span>
+            I understand that this form is
+            <strong>not confidential</strong>.
+            My contact information is not collected for marketing purposes or sold.
+            <b>*</b>
+        </span>
+
+        <select name="acknowledgment" required>
+            <option value="">Please select</option>
+            <option value="I acknowledge">I acknowledge</option>
+        </select>
+    </label>
+
+    <button class="button" type="submit">
+        Submit inquiry
+        <span aria-hidden="true">&nearrow;</span>
+    </button>
+
+</form>
     <aside class="contact-aside">
      <span class="section-tag">
       Already working together?
@@ -178,7 +167,7 @@
      </h2>
   
      <p>
-     Current clients are provided my office phone number and email during the first session. We discuss resources for support outside of sessions as is clinically indicated. For non-urgent matters, you can also click <a href="https://thegreenhousetherapy.sessionshealth.com/">here</a> to message me through the portal!
+      Current clients are provided my office phone number and email during the first session. We discuss resources for support outside of sessions as is clinically indicated. For non-urgent matters, you can also click <a href="https://thegreenhousetherapy.sessionshealth.com/">here</a> to message me through the portal!
      </p>
     </aside>
    </section>
