@@ -10,12 +10,17 @@ if (menuButton && navigation) {
   });
 }
 
+
 const contactForm = document.querySelector('#contact-form');
 
 if (contactForm) {
-  contactForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const status = contactForm.querySelector('.form-status');
-    status.textContent = 'This preview is not connected to a form service yet, so your message has not been sent.';
+  contactForm.addEventListener('submit', () => {
+    const button = contactForm.querySelector('button[type="submit"]');
+
+    if (button) {
+      button.textContent = 'Sending...';
+      button.disabled = true;
+    }
   });
 }
+
